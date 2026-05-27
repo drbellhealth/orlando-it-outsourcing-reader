@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://orlando-it-outsourcing-v7.example/sitemap.xml
